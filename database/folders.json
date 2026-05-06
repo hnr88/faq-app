@@ -1,0 +1,200 @@
+[
+  {
+    "id": "folder:.",
+    "path": "",
+    "name": "faq-app",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T17:14:01.181Z",
+    "lastReadAt": "2026-05-06T17:14:01.181Z"
+  },
+  {
+    "id": "folder:.claude",
+    "path": ".claude",
+    "name": ".claude",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.claude/agents",
+    "path": ".claude/agents",
+    "name": "agents",
+    "parentPath": ".claude",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.claude/agents/nextjs",
+    "path": ".claude/agents/nextjs",
+    "name": "nextjs",
+    "parentPath": ".claude/agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.claude/agents/react",
+    "path": ".claude/agents/react",
+    "name": "react",
+    "parentPath": ".claude/agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.claude/commands",
+    "path": ".claude/commands",
+    "name": "commands",
+    "parentPath": ".claude",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.idea",
+    "path": ".idea",
+    "name": ".idea",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.next",
+    "path": ".next",
+    "name": ".next",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:.next/types",
+    "path": ".next/types",
+    "name": "types",
+    "parentPath": ".next",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents",
+    "path": "agents",
+    "name": "agents",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents/agent-reference",
+    "path": "agents/agent-reference",
+    "name": "agent-reference",
+    "parentPath": "agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents/architecture",
+    "path": "agents/architecture",
+    "name": "architecture",
+    "parentPath": "agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents/features",
+    "path": "agents/features",
+    "name": "features",
+    "parentPath": "agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents/tasks",
+    "path": "agents/tasks",
+    "name": "tasks",
+    "parentPath": "agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:agents/technical-decisions",
+    "path": "agents/technical-decisions",
+    "name": "technical-decisions",
+    "parentPath": "agents",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:public",
+    "path": "public",
+    "name": "public",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:src",
+    "path": "src",
+    "name": "src",
+    "parentPath": null,
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  },
+  {
+    "id": "folder:src/app",
+    "path": "src/app",
+    "name": "app",
+    "parentPath": "src",
+    "status": "existing",
+    "tracked": true,
+    "discoveredAt": "2026-05-06T15:00:01.513Z",
+    "updatedAt": "2026-05-06T15:00:01.513Z",
+    "lastReadAt": null
+  }
+]

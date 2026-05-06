@@ -1,0 +1,508 @@
+[
+  {
+    "id": "event_4f84fded-9e30-4bc1-8fed-c5449ae89c87",
+    "type": "project_scanned",
+    "targetPath": null,
+    "timestamp": "2026-05-06T15:00:01.493Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "projectName": "faq-app",
+      "projectPath": "/Users/hunor.nagy/Code/faq-app",
+      "folderCount": 18,
+      "fileCount": 56
+    }
+  },
+  {
+    "id": "event_f53d7778-9ad2-48a5-acce-caf7e6386265",
+    "type": "project_scanned",
+    "targetPath": null,
+    "timestamp": "2026-05-06T15:00:01.513Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "projectName": "faq-app",
+      "projectPath": "/Users/hunor.nagy/Code/faq-app",
+      "folderCount": 18,
+      "fileCount": 56
+    }
+  },
+  {
+    "id": "event_d628b973-8179-416f-9f02-73233290f894",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:08:00.651Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_df484aba-50da-4417-babb-d0b5190f02e0",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:08:10.203Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_e05c4b0f-d90d-46ef-bf19-871d47817732",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:08:18.758Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_bffc0587-a1c5-45cd-bf74-2993e79c357a",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:10:31.724Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_3ac247af-e151-46c9-b3fc-bacbf5094a27",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:10:47.646Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_2cc8cb97-6b90-499b-bfb1-bb48e0b9216f",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:11:15.244Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_d32e9bcc-2ca3-46b0-a185-8bef7acef7ef",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:12:32.917Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_59580f8c-9a40-4db7-a065-043bccfe73cf",
+    "type": "file_opened",
+    "targetPath": "jsconfig.json",
+    "timestamp": "2026-05-06T15:25:38.101Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "event_254013e8-68ca-4e28-9d77-b06ab80e5a59",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T15:25:52.230Z",
+    "payload": {
+      "agentId": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+      "name": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_77d12c57-1103-4a4d-8d59-59b95aadbe08",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:26:10.879Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_3c74372c-29b6-4e80-8a46-87b7d2115698",
+    "type": "file_opened",
+    "targetPath": "jsconfig.json",
+    "timestamp": "2026-05-06T15:26:10.886Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "event_6199b3d8-2157-44dc-8ea3-160f30c85b50",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:29:35.108Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_997f9afb-5ce5-48a0-b178-bd6d4573f8a8",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:32:53.940Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_fcfaff91-6b9a-40ed-814c-cf4a41c1044c",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:33:57.345Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_6bb3ea3b-e49e-4256-a35e-299af6c03660",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:34:15.797Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_1d9b6def-8bb9-40ac-a618-02c9ec9b0a27",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:34:44.099Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_ce49de7a-0432-4cf4-94d8-3fcbcd496ad3",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:37:06.423Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_264d8ca6-e7c5-41d4-9264-58cf480e0e04",
+    "type": "folder_opened",
+    "targetPath": "node_modules",
+    "timestamp": "2026-05-06T15:37:48.913Z",
+    "payload": {
+      "entryCount": 40
+    }
+  },
+  {
+    "id": "event_5fff9943-84f2-43b4-a80a-2a0110b4b529",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:38:10.633Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_d6840ffc-bedd-4919-aa61-8d368c1a05c3",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:41:45.334Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_ee375494-da53-47ee-9b84-1feb83fc1910",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:41:45.547Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_421390f2-032b-427d-b578-b4ebbca75b7a",
+    "type": "folder_opened",
+    "targetPath": "database",
+    "timestamp": "2026-05-06T15:42:30.337Z",
+    "payload": {
+      "entryCount": 11
+    }
+  },
+  {
+    "id": "event_73010117-fd75-4156-ae16-665e49967f79",
+    "type": "file_opened",
+    "targetPath": "database/files.json",
+    "timestamp": "2026-05-06T15:42:31.016Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "event_5233b9df-06a1-40c3-bf2a-64a3bb50cc9f",
+    "type": "folder_opened",
+    "targetPath": "database/exports",
+    "timestamp": "2026-05-06T15:42:33.230Z",
+    "payload": {
+      "entryCount": 0
+    }
+  },
+  {
+    "id": "event_e606b29e-92a0-47f2-ab95-fb78507a395d",
+    "type": "folder_opened",
+    "targetPath": "database",
+    "timestamp": "2026-05-06T15:42:38.037Z",
+    "payload": {
+      "entryCount": 11
+    }
+  },
+  {
+    "id": "event_550ccd60-8d47-42b8-9555-382869822e48",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:42:39.312Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_cfaa927c-35c3-4253-b0bb-13840a4af4d3",
+    "type": "file_opened",
+    "targetPath": "CLAUDE.md",
+    "timestamp": "2026-05-06T15:42:41.007Z",
+    "payload": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "event_a2e5da8f-c85a-46c6-9a0d-5ea8e0666654",
+    "type": "file_opened",
+    "targetPath": "jsconfig.json",
+    "timestamp": "2026-05-06T15:42:43.804Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "event_7ea91da0-8c92-4d03-b7b8-6cb4b329ade2",
+    "type": "file_opened",
+    "targetPath": "AGENTS.md",
+    "timestamp": "2026-05-06T15:42:44.825Z",
+    "payload": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "event_60bd32e1-89f0-48a3-9098-a323baa57fff",
+    "type": "file_opened",
+    "targetPath": "jsconfig.json",
+    "timestamp": "2026-05-06T15:42:48.980Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "event_98c9601a-3206-4dac-a248-09040ae5f920",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:49:21.770Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_8157ad02-c10f-4afc-9439-1a604528e2fa",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:49:40.483Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_fea9d961-4fb0-44a2-b580-3180b93fad30",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T15:50:50.239Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_0b209411-5703-4b8e-bf00-527fddc62ce7",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:03:21.239Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_0409b78e-30d4-49da-b27d-83b02a342233",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:04:52.093Z",
+    "payload": {
+      "agentId": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+      "name": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_ed5798a4-cdb5-42b8-84fc-24fbb4ad062e",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:05:15.058Z",
+    "payload": {
+      "agentId": "efc74751-2656-40da-a704-14b5017eb31a",
+      "name": "efc74751-2656-40da-a704-14b5017eb31a",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_e5791601-8297-4733-8eb3-5827d570d61a",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:05:21.308Z",
+    "payload": {
+      "agentId": "efc74751-2656-40da-a704-14b5017eb31a",
+      "name": "efc74751-2656-40da-a704-14b5017eb31a",
+      "role": "harness",
+      "status": "stopped"
+    }
+  },
+  {
+    "id": "event_5d95ca54-a54e-49f2-8b01-547c70d2a3c4",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:05:23.077Z",
+    "payload": {
+      "agentId": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+      "name": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_d29f286c-ef06-4387-8601-c4568d20d2aa",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:05:45.476Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_37c71289-18bb-4797-8a4b-0b454e5284b3",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:06:47.938Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_fb6947fa-1257-4324-85de-6cbc0edb6044",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:07:32.207Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_e169439e-8f1e-45f5-b9ac-63b3531c8662",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:07:38.007Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_eb1fd0ba-c7e4-4707-80b0-c51e376ce5fb",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:08:10.864Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_e92cb6f5-30e4-46db-8e23-75af5c30ff96",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:10:50.794Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_8cb63318-eeb0-411a-a1fe-0fdc1c5cbddd",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:11:19.889Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_2cf35567-6c7a-4701-896e-18b3955a0ff6",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:11:40.943Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_518e5678-527a-4806-baba-a758f7ec22e7",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:12:15.706Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_81e3ac62-866b-4028-a49c-f684ac27d620",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:12:24.545Z",
+    "payload": {
+      "agentId": "92c21ca4-2387-4b97-99d7-4862635007a5",
+      "name": "92c21ca4-2387-4b97-99d7-4862635007a5",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_b92d2bda-04ca-484c-937a-91759160c7a1",
+    "type": "agent_state_changed",
+    "targetPath": null,
+    "timestamp": "2026-05-06T17:12:35.643Z",
+    "payload": {
+      "agentId": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+      "name": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "event_e9347351-5b52-4c02-822a-cacc073731f4",
+    "type": "folder_opened",
+    "targetPath": "",
+    "timestamp": "2026-05-06T17:14:01.181Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "event_3db8490d-285d-4f5f-a0d8-113bab636f45",
+    "type": "file_opened",
+    "targetPath": "CLAUDE.md",
+    "timestamp": "2026-05-06T17:14:08.681Z",
+    "payload": {
+      "language": "markdown"
+    }
+  }
+]

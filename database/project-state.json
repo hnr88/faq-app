@@ -1,0 +1,25 @@
+{
+  "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+  "status": "active",
+  "activeFolder": "",
+  "openFilePaths": [],
+  "activeFilePath": null,
+  "explorerViewMode": "tree",
+  "workspaceTabs": {
+    "openTabs": [
+      {
+        "id": "files-default",
+        "type": "files",
+        "title": "Files",
+        "createdAt": "1970-01-01T00:00:00.000Z"
+      }
+    ],
+    "activeTabId": "files-default"
+  },
+  "users": [],
+  "activeUserId": null,
+  "lastEventId": "event_3db8490d-285d-4f5f-a0d8-113bab636f45",
+  "lastMovementId": null,
+  "lastScanAt": "2026-05-06T15:00:01.513Z",
+  "updatedAt": "2026-05-06T17:15:49.222Z"
+}

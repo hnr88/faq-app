@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "operation_183f13a7-a4a0-4788-945a-a225e87511ea",
+    "type": "project_scanned",
+    "timestamp": "2026-05-06T15:00:01.510Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "projectName": "faq-app",
+      "projectPath": "/Users/hunor.nagy/Code/faq-app",
+      "folderCount": 18,
+      "fileCount": 56
+    }
+  },
+  {
+    "id": "operation_76f0e39e-ce16-4154-a656-4958fea11d8c",
+    "type": "project_scanned",
+    "timestamp": "2026-05-06T15:00:01.541Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "projectName": "faq-app",
+      "projectPath": "/Users/hunor.nagy/Code/faq-app",
+      "folderCount": 18,
+      "fileCount": 56
+    }
+  },
+  {
+    "id": "operation_95814084-b5e6-42a2-9d43-c90d145431d1",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:08:00.653Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_6f4ef7d8-2224-4d1d-bd0e-4a130df18863",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:08:10.209Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_cf661ba2-5e1f-485f-8c3f-043144a7ff50",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:08:18.762Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_f8cef827-b726-4eb9-bcbc-cb1bb66287a6",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:10:31.726Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_14fb4401-8e80-4915-a419-c5aec431ea58",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:10:47.648Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_c0883493-9bce-4e96-ba91-e8903960c916",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:11:15.245Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_cf1a0715-52b1-4450-954f-dadd50dac2e0",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:12:32.919Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_21366c17-d21a-4fff-8a16-0565d3435d61",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:25:38.102Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "operation_f27a92bd-ae32-40be-bd36-ce1160006783",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T15:25:52.231Z",
+    "payload": {
+      "agentId": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+      "name": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_c8726de1-7594-4f52-b4a9-d596614ec876",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:26:10.882Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_ab34ea9e-b2e0-47b1-98db-3a68ad427616",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:26:10.888Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "operation_2c620b06-0280-4d99-be95-7b5f964fadd0",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:29:35.111Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_b13d8e31-e00b-433c-b405-86d6d3498832",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:32:53.943Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_9183fff3-7f4e-4870-9b0f-0a207cba9564",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:33:57.350Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_0a622d9c-972e-40bb-afc8-b30064c699ce",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:34:15.801Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_b3b787b7-80dd-4880-a4c5-0086495060ee",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:34:44.102Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_c41f1625-32d7-49e8-bdb5-1a19d557508c",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:37:06.425Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_8d6cd890-6361-4a91-b465-d8fcecdacce7",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:37:48.914Z",
+    "payload": {
+      "entryCount": 40
+    }
+  },
+  {
+    "id": "operation_f20e7004-c9ea-429a-afb8-b808c0ed6e4d",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:38:10.635Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_a230118b-2697-4378-b6ac-b364744b0db9",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:41:45.342Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_d82aea2a-4932-48a4-b261-8dd06c63429b",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:41:45.552Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_797deb29-b713-45c1-b732-81a25bd2cb0d",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:42:30.339Z",
+    "payload": {
+      "entryCount": 11
+    }
+  },
+  {
+    "id": "operation_f6b02a51-55bb-4cec-9580-325566691ca8",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:42:31.018Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "operation_fe0c4ea3-3535-4868-9c37-ca7041899217",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:42:33.232Z",
+    "payload": {
+      "entryCount": 0
+    }
+  },
+  {
+    "id": "operation_798d0c24-cac1-4b31-a7a7-1d71d8eb186c",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:42:38.039Z",
+    "payload": {
+      "entryCount": 11
+    }
+  },
+  {
+    "id": "operation_2a3ccc67-e7b0-40a0-a08b-53e24aeb4e33",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:42:39.317Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_7ac2e6a3-0f9f-4e9e-85fd-0ea4fa82fdce",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:42:41.010Z",
+    "payload": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "operation_cc480bde-39f0-4ac9-a7ec-95fd9d9a6ab8",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:42:43.806Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "operation_849c5a0d-6a96-4f6d-9dfb-110512197d97",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:42:44.827Z",
+    "payload": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "operation_46a0ea05-2d78-42de-8478-61aba404a67b",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T15:42:48.982Z",
+    "payload": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "operation_19348a3a-cf09-4e77-aa2f-05549592ed81",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:49:21.773Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_bf6aca7c-4d85-4398-a9b9-7cf8cf333a83",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T15:49:22.752Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_d256465f-1963-43da-9a38-292482d23f7d",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:49:40.486Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_fe0229ce-dd7b-4206-a73d-f6b67d6a3f3e",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T15:49:41.008Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_89baa6de-30f8-4abf-97fc-30433a9696ee",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T15:50:50.253Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_f2235197-3c35-47bb-aa67-8415a532e1f5",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:03:21.242Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_ac19fb6b-3bb0-4cce-bc6c-889c50dc97a3",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:03:22.230Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_6167124b-f222-4510-ae48-17c643d860c0",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:04:52.094Z",
+    "payload": {
+      "agentId": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+      "name": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_be64e725-f7db-4a97-9a8c-5b1a5332f44e",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:05:15.060Z",
+    "payload": {
+      "agentId": "efc74751-2656-40da-a704-14b5017eb31a",
+      "name": "efc74751-2656-40da-a704-14b5017eb31a",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_a0cc3bed-b1fd-4fdd-9085-1eef644a1d4f",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:05:21.309Z",
+    "payload": {
+      "agentId": "efc74751-2656-40da-a704-14b5017eb31a",
+      "name": "efc74751-2656-40da-a704-14b5017eb31a",
+      "role": "harness",
+      "status": "stopped"
+    }
+  },
+  {
+    "id": "operation_643758cc-6a9e-4d48-8e1e-8cd52a46ec91",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:05:23.085Z",
+    "payload": {
+      "agentId": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+      "name": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_46d17877-99ec-49b2-bbd7-8f610bc2659f",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:05:45.483Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_c38c60c2-e12f-48df-829b-4c9af65d05e6",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:05:45.959Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_e2432506-4cea-40db-8f5d-00bbf56290b7",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:06:47.943Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_dae2ff8c-f030-4f08-b2e8-fb62010a11a6",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:06:48.416Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_f208313f-b403-4c21-b5d6-a38dc05918fc",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:07:32.211Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_7712403d-daaf-4170-99ce-268aca471d24",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:07:32.688Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree"
+    }
+  },
+  {
+    "id": "operation_e27055e1-7733-455a-9c66-110a54231104",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:07:38.009Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_2c5c6bd5-d349-45e2-8505-8779add1701b",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:07:39.088Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid"
+    }
+  },
+  {
+    "id": "operation_d650f000-6c9c-4b0c-b98b-cac31d55dc39",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:08:10.870Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_6c097f95-63b6-4884-b792-a5ceb037e8c1",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:08:11.419Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid"
+    }
+  },
+  {
+    "id": "operation_b5f92cb2-a1b9-4445-9a6d-51c0fa3ff460",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:10:50.805Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_cc048773-38e8-41e2-971f-e92c099b0b44",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:11:19.896Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_cb1ebe6d-5814-4893-9f51-e4492f04526c",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:11:40.953Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_5cf20334-d094-4833-bf3e-6c5b896292bb",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:11:41.372Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_0a24de06-4c40-4d4d-b9f7-84a62ff7c030",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:11:41.477Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_77aaad87-3530-4378-962e-cded9c4b2ea0",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:11:49.613Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_a9f07a10-62e7-441a-86a9-a3fce9c3cb42",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:11:56.739Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_c133ab03-7011-48bb-8c68-095666a206a0",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:09.936Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "terminal-default"
+      }
+    }
+  },
+  {
+    "id": "operation_eabd45a5-a156-44df-993e-46948ddf562e",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:13.619Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-2462d4f8-f15d-4bef-8021-5a0e0761fd23",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "2026-05-06T17:12:13.284Z"
+          }
+        ],
+        "activeTabId": "terminal-2462d4f8-f15d-4bef-8021-5a0e0761fd23"
+      }
+    }
+  },
+  {
+    "id": "operation_7ec9b6c8-003f-46f6-a05a-ffa4b54b7934",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:14.863Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-default",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-2462d4f8-f15d-4bef-8021-5a0e0761fd23",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "2026-05-06T17:12:13.284Z"
+          }
+        ],
+        "activeTabId": "terminal-default"
+      }
+    }
+  },
+  {
+    "id": "operation_4bd80f28-a976-43b5-b433-3407b8c6563f",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:15.488Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "terminal-2462d4f8-f15d-4bef-8021-5a0e0761fd23",
+            "type": "terminal",
+            "title": "Terminal",
+            "createdAt": "2026-05-06T17:12:13.284Z"
+          }
+        ],
+        "activeTabId": "terminal-2462d4f8-f15d-4bef-8021-5a0e0761fd23"
+      }
+    }
+  },
+  {
+    "id": "operation_b2eb7980-a7f8-4f57-94e1-d265872c2b39",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:12:15.709Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_c4064065-adf5-4f48-9d9b-c1d983ee173b",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:16.028Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_2ae028e8-5fbb-420e-86f3-10b4b5f5afed",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:16.197Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_73c70fcb-10b0-4fde-9479-ab024608061e",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:17.959Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:17.605Z"
+          }
+        ],
+        "activeTabId": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327"
+      }
+    }
+  },
+  {
+    "id": "operation_0f51e16b-d3f7-45ef-a6e9-ee8bb2421ab1",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:12:24.546Z",
+    "payload": {
+      "agentId": "92c21ca4-2387-4b97-99d7-4862635007a5",
+      "name": "92c21ca4-2387-4b97-99d7-4862635007a5",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_43f42b09-d8de-4d0e-80c8-71432499ae87",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:24.803Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:17.605Z"
+          },
+          {
+            "id": "harnesses-b0366b51-42ae-47e4-96d2-8ff7e2d0dc1f",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:24.439Z"
+          }
+        ],
+        "activeTabId": "harnesses-b0366b51-42ae-47e4-96d2-8ff7e2d0dc1f"
+      }
+    }
+  },
+  {
+    "id": "operation_0072896f-3d27-4d3b-9c76-81c3175a7550",
+    "type": "agent_state_changed",
+    "timestamp": "2026-05-06T17:12:35.663Z",
+    "payload": {
+      "agentId": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+      "name": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+      "role": "harness",
+      "status": "running"
+    }
+  },
+  {
+    "id": "operation_7b86d9bd-6a56-4449-94dc-8ad8dadf20c7",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:12:35.798Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:17.605Z"
+          },
+          {
+            "id": "harnesses-b0366b51-42ae-47e4-96d2-8ff7e2d0dc1f",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:24.439Z"
+          },
+          {
+            "id": "harnesses-87c5dd82-f34c-435f-b4db-80911682debd",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:35.454Z"
+          }
+        ],
+        "activeTabId": "harnesses-87c5dd82-f34c-435f-b4db-80911682debd"
+      }
+    }
+  },
+  {
+    "id": "operation_6d0abafc-7170-42bf-98f1-eb37a2fd12fa",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:13:55.877Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:17.605Z"
+          },
+          {
+            "id": "harnesses-87c5dd82-f34c-435f-b4db-80911682debd",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:35.454Z"
+          }
+        ],
+        "activeTabId": "harnesses-87c5dd82-f34c-435f-b4db-80911682debd"
+      }
+    }
+  },
+  {
+    "id": "operation_cece9e6b-7a94-4363-bc14-c3888022789e",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:13:56.834Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "id": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327",
+            "type": "harnesses",
+            "title": "Harnesses",
+            "createdAt": "2026-05-06T17:12:17.605Z"
+          }
+        ],
+        "activeTabId": "harnesses-00b2b9c5-07b7-4fef-82e4-245b4f10e327"
+      }
+    }
+  },
+  {
+    "id": "operation_760e5dfd-0442-44e8-8971-ecf06b5fe8db",
+    "type": "folder_opened",
+    "timestamp": "2026-05-06T17:14:01.183Z",
+    "payload": {
+      "entryCount": 20
+    }
+  },
+  {
+    "id": "operation_52fb854c-4e48-4ceb-8c61-17a9a2440adb",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:14:01.446Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_f4037023-a848-41e1-9fa1-f1ee2034929c",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:14:01.680Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_b9d6f06a-e455-4b36-bc9f-aac3d0d14926",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:14:07.568Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_14ad6fcb-4e32-4a10-a034-5ccda572b57a",
+    "type": "file_opened",
+    "timestamp": "2026-05-06T17:14:08.683Z",
+    "payload": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "operation_f4bcb8d3-9347-43d5-b8e8-979334ff6eeb",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:14:09.059Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [
+        "CLAUDE.md"
+      ],
+      "activeFilePath": "CLAUDE.md",
+      "explorerViewMode": "tree",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_4bd56171-2485-4d46-971c-1639140d9de4",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:15:00.244Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [
+        "CLAUDE.md"
+      ],
+      "activeFilePath": "CLAUDE.md",
+      "explorerViewMode": "grid",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_0a80e7af-5fad-4846-a13d-873067310c9d",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:15:01.155Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [
+        "CLAUDE.md"
+      ],
+      "activeFilePath": "CLAUDE.md",
+      "explorerViewMode": "tree",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  },
+  {
+    "id": "operation_1c9bd7fe-367e-4ad4-948b-d9bb7eccde8c",
+    "type": "editor_session_saved",
+    "timestamp": "2026-05-06T17:15:10.969Z",
+    "payload": {
+      "projectId": "543e9810-63e0-455b-8f31-b70b0161aac2",
+      "activeFolder": "",
+      "openFilePaths": [],
+      "activeFilePath": null,
+      "explorerViewMode": "tree",
+      "workspaceTabs": {
+        "openTabs": [
+          {
+            "id": "files-default",
+            "type": "files",
+            "title": "Files",
+            "createdAt": "1970-01-01T00:00:00.000Z"
+          }
+        ],
+        "activeTabId": "files-default"
+      }
+    }
+  }
+]

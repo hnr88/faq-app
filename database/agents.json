@@ -1,0 +1,93 @@
+[
+  {
+    "id": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+    "name": "66df14d7-c123-43af-9ee6-bb1af622f3cc",
+    "role": "harness",
+    "status": "running",
+    "startedAt": "2026-05-06T15:25:52.223Z",
+    "completedAt": null,
+    "outputs": [],
+    "payload": {
+      "command": "claude --dangerously-skip-permissions",
+      "dangerousAcceptMode": false,
+      "pid": 23346,
+      "error": null
+    },
+    "updatedAt": "2026-05-06T15:25:52.226Z"
+  },
+  {
+    "id": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+    "name": "15e0df37-098a-4be0-a0cc-afabcc7b83f4",
+    "role": "harness",
+    "status": "running",
+    "startedAt": "2026-05-06T17:04:52.088Z",
+    "completedAt": null,
+    "outputs": [],
+    "payload": {
+      "command": "claude --dangerously-skip-permissions",
+      "dangerousAcceptMode": false,
+      "pid": 8166,
+      "error": null
+    },
+    "updatedAt": "2026-05-06T17:04:52.091Z"
+  },
+  {
+    "id": "efc74751-2656-40da-a704-14b5017eb31a",
+    "name": "efc74751-2656-40da-a704-14b5017eb31a",
+    "role": "harness",
+    "status": "stopped",
+    "startedAt": "2026-05-06T17:05:15.046Z",
+    "completedAt": "2026-05-06T17:05:21.301Z",
+    "outputs": [],
+    "payload": {},
+    "updatedAt": "2026-05-06T17:05:21.305Z"
+  },
+  {
+    "id": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+    "name": "a10f10ca-759e-44f2-ad01-f139a14ae93e",
+    "role": "harness",
+    "status": "running",
+    "startedAt": "2026-05-06T17:05:23.032Z",
+    "completedAt": null,
+    "outputs": [],
+    "payload": {
+      "command": "codex --dangerously-bypass-approvals-and-sandbox",
+      "dangerousAcceptMode": false,
+      "pid": 9608,
+      "error": null
+    },
+    "updatedAt": "2026-05-06T17:05:23.056Z"
+  },
+  {
+    "id": "92c21ca4-2387-4b97-99d7-4862635007a5",
+    "name": "92c21ca4-2387-4b97-99d7-4862635007a5",
+    "role": "harness",
+    "status": "running",
+    "startedAt": "2026-05-06T17:12:24.533Z",
+    "completedAt": null,
+    "outputs": [],
+    "payload": {
+      "command": "claude --dangerously-skip-permissions",
+      "dangerousAcceptMode": false,
+      "pid": 28648,
+      "error": null
+    },
+    "updatedAt": "2026-05-06T17:12:24.541Z"
+  },
+  {
+    "id": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+    "name": "b92e2e7c-32bf-417a-825d-8dbcce2e7e86",
+    "role": "harness",
+    "status": "running",
+    "startedAt": "2026-05-06T17:12:35.567Z",
+    "completedAt": null,
+    "outputs": [],
+    "payload": {
+      "command": "codex --dangerously-bypass-approvals-and-sandbox",
+      "dangerousAcceptMode": false,
+      "pid": 29896,
+      "error": null
+    },
+    "updatedAt": "2026-05-06T17:12:35.614Z"
+  }
+]
